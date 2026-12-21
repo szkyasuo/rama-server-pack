@@ -2665,6 +2665,10 @@ file = "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar"
 hash = "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184"
 
 [[files]]
+file = "mods/mekasuitbossdrops-1.0.0.jar"
+hash = "cdb6b337a3049e1f1212ea331c0680e087f747b14d09e94967fb54907b7ca0e1"
+
+[[files]]
 file = "mods/mekmm-1.21.1-1.4.1.jar"
 hash = "58d4eb5630c179f54cea6c91180eb4c1ba27f70ef2417d73d78be76061791219"
 
