@@ -1,0 +1,13 @@
+["TaCZ Attributes Auto-Apply Settings"]
+	#プレイヤーがログインした際に、自動で「/attribute <player> <id> base set <value>」
+	#を実行したのと同じ効果を適用します。
+	#
+	#書式: "modid:attribute_id=数値"
+	#例: "tacz_attributes:gun_damage=0.5"  → 全ての銃ダメージを0.5倍にする
+	#
+	#TaCZ Attributesが提供する属性であれば何でも指定できます
+	#(gun_damage, gun_recoil, gun_inaccuracy, sniper_damage 等)。
+	#複数指定する場合は配列に複数行追加してください。
+	#指定したIDの属性が見つからない場合(TaCZ Attributes未導入等)は
+	#その項目だけ無視され、エラーにはなりません。
+	attributeOverrides = ["tacz_attributes:gun_damage=0.5"]

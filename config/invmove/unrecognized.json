@@ -1,0 +1,39 @@
+{
+  "allowMovement": {
+    "net.alshanex.alshanex_familiars.client.guide.GuideScreen": true,
+    "mezz.jei.gui.recipes.RecipesGui": true,
+    "net.minecraft.client.gui.screens.PauseScreen": true,
+    "net.minecraft.client.gui.screens.options.OptionsScreen": true,
+    "net.minecraft.client.gui.screens.options.SoundOptionsScreen": true,
+    "net.minecraft.client.gui.screens.options.controls.ControlsScreen": true,
+    "net.minecraft.client.gui.screens.options.MouseSettingsScreen": true,
+    "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen": true,
+    "com.blamejared.controlling.client.NewKeyBindsScreen": true,
+    "org.violetmoon.quark.base.client.config.QuarkConfigHomeScreen": true,
+    "org.violetmoon.zeta.client.config.screen.SectionScreen": true,
+    "net.irisshaders.iris.gui.screen.ShaderPackScreen": true,
+    "io.wispforest.accessories.client.gui.ScreenVariantSelectionScreen": true,
+    "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
+    "journeymap.client.ui.dialog.about.AboutScreen": true,
+    "journeymap.client.ui.fullscreen.Fullscreen": true,
+    "team.creative.solonion.client.gui.screen.FoodBookScreen": true,
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
+    "journeymap.client.ui.waypointmanager.WaypointManager": true,
+    "journeymap.client.ui.waypointmanager.group.DeleteConfirmGroupPopup": true,
+    "io.redspace.ironsspellbooks.gui.EldritchResearchScreen": true,
+    "top.theillusivec4.curios.client.gui.CuriosScreen": true,
+    "io.redspace.ironsspellbooks.gui.inscription_table.InscriptionTableScreen": true,
+    "com.supermartijn642.core.gui.WidgetScreen": true,
+    "com.tacz.guns.client.gui.GunSmithTableScreen": true
+  },
+  "hideBackground": {
+    "net.alshanex.alshanex_familiars.client.guide.GuideScreen": true,
+    "mezz.jei.gui.recipes.RecipesGui": true,
+    "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
+    "io.redspace.ironsspellbooks.gui.EldritchResearchScreen": true,
+    "top.theillusivec4.curios.client.gui.CuriosScreen": true,
+    "io.redspace.ironsspellbooks.gui.inscription_table.InscriptionTableScreen": true,
+    "com.supermartijn642.core.gui.WidgetScreen": true,
+    "com.tacz.guns.client.gui.GunSmithTableScreen": true
+  }
+}

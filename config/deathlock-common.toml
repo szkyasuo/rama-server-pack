@@ -1,0 +1,17 @@
+["Death Penalty Settings"]
+	#プレイヤーが特定のモブに倒された後、そのモブに対してダメージを
+	#与えられなくなる時間(tick, 20tick=1秒)。
+	#例: 600 = 倒されてから30秒間、そのモブにダメージを与えられない
+	# Default: 600
+	# Range: 0 ~ 1000000
+	lockDurationTicks = 600
+	#trueの場合、素の最大体力がhighHealthThreshold以上のモブ(ボス級)に
+	#倒された場合のみこの制限を適用します。falseにすると、どんなモブに
+	#倒されてもこの制限が適用されます(雑魚モブも含む)。
+	restrictToHighHealthMobs = true
+	#「ボス級」とみなす、モブの素の最大体力の閾値。
+	# Default: 150.0
+	# Range: 0.0 ~ 1000000.0
+	highHealthThreshold = 150.0
+	#ダメージが無効化された際にプレイヤーへメッセージを送るか
+	sendMessage = true

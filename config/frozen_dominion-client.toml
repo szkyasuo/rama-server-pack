@@ -1,0 +1,81 @@
+#Visual only. Yours alone - it changes nothing for anyone else.
+[visuals]
+	#Stop the camera shaking at the blows of the citadel's creatures - the Bone Lord's
+	#stomps, the Ice Monstrosity's and Velkhar's hits. Meant for recording, mob battles
+	#above all. False (the default) keeps the shake. Your own weapons and the cutscenes'
+	#camera moves are not touched.
+	disableCameraShake = false
+	#How strong the creatures' camera shake is: 1 as made, 0.5 half, 0 none (as
+	#disableCameraShake). For anyone the shaking bothers.
+	#PL: Sila trzesienia kamery od ciosow stworzen: 1 pelna, 0 wylaczona.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	screenShake = 1.0
+	#Stop the camera shaking at the blows of your own relics - the Throne's Bane's slam and
+	#plunge, the Femur's, the Marshal's Lance's charge and stoop, the Reaper's Sweep and the
+	#bell of the Last Harvest, the Hollow King's bell, the Coronation and the rest. Short jolts,
+	#a degree or two at the most. False (the default) keeps them. The creatures' blows have
+	#their own switch above.
+	disableWeaponShake = false
+	#While the roll (X) is cooling, a thin ring fills round the crosshair, and a soft tick
+	#sounds in your ears the moment it is back. False hides both. The roll itself is not
+	#touched.
+	rollHud = true
+	#Draw the Frostbite on whoever has it - you in third person, other players, creatures:
+	#rime settles on the head, the shoulders and the top of the arms, lower with each of its
+	#three levels, and melts off when it ends; a quiet crackle of frost goes with it. Past
+	#32 blocks it is not drawn. False hides it and its sound. The effect itself is not touched.
+	frostbiteOverlay = true
+	#Draw the Shade Veil's dusk over the screen for its five seconds: dark edges, a part-negative
+	#picture, a ghosting and a faint grain, pulsing slowly. False leaves the screen as it is.
+	#The effect itself (nothing hunting can mark you) is not touched.
+	shadeVeilOverlay = true
+	#Name each place across the screen as you come into it - the Expedition Camp, the
+	#lighthouse and the citadel's halls one by one - once, and not again for five minutes.
+	#In a boss fight it is drawn small, under the bars; never over a scene. False hides it.
+	zoneTitles = true
+	#Velkhar's own grand health bar: his drawing built out larger, a crown behind his crown, his
+	#painted name, a colour and a turn for each of his four phases. False brings back the old
+	#bar, the court's size.
+	grandVelkharBar = true
+	#Play the bosses' scenes: Velkhar's, the court keepers' entrances and deaths, the Ice
+	#Monstrosity waking. False keeps your own camera, controls and HUD through them - no black
+	#bars, no titles - and their spoken lines come as a plain caption over the hotbar. The fight
+	#still pauses while the boss does his scene: he plays it out where he stands and cannot be
+	#hurt in it, and a keeper's scene still keeps you from harm and holds the creatures round you.
+	cutscenes = true
+	#Velkhar holds the new Bulwark (R3) in the first phase - the shield's own model and sheet, as
+	#the player's - in place of his old shield. False brings his old shield back. Only the look:
+	#the fight is not touched.
+	velkharShieldR3 = true
+	#The Sovereign's Lament's light (06.12.2026): glowing motes breathing along its blade and glowing
+	#frost sifting off it - the player's (in the hand, on the ground, in a frame; a few in the
+	#inventory) and Velkhar's own blades (the Lament's breath, the Stormblade, the Twin Blades).
+	#False keeps the blades still. Only the look.
+	lamentSnow = true
+	#The points on the pillars of Velkhar's iceberg are small crags of ice (three models, one
+	#picked for each pillar). False brings the old plain cone back. Only the look: the pillars,
+	#where they stand and how they break are not touched.
+	spireModels = true
+	#While you hold the Powder Master's Lamp in either hand, gold ore (every block in the
+	#forge:ores/gold tag, other mods' too) within this many blocks glows through the stone in
+	#the lamp's warm light - the nearest 256. 0 turns it off.
+	# Default: 20
+	# Range: 0 ~ 32
+	lampGoldRange = 20
+	#Riding the King's Sledge fast: how much the view widens (a few degrees of field of view at its
+	#top speed, times the game's own FOV Effects slider) and leans with the sledge in a turn (a few
+	#degrees at most). 1 as made, 0 none.
+	#PL: Szybka jazda saniami: jak bardzo poszerza sie pole widzenia i przechyla kamera na zakrecie.
+	#1 jak zrobione, 0 wcale.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	sledgeCamera = 1.0
+
+#Sound only. Yours alone - it changes nothing for anyone else.
+[sound]
+	#Hear the bosses' and the court keepers' spoken lines - Velkhar's sentences, the keepers'
+	#intros, fight lines and deaths, the Herald's. False silences the recorded voices only:
+	#their words still come in the chat and as the scenes' captions, and the roars, cries,
+	#blows and music of the fight are not touched.
+	bossVoiceLines = true

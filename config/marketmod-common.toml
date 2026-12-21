@@ -1,0 +1,74 @@
+["Market Settings"]
+	#新規プレイヤーの初期所持金
+	# Default: 100
+	# Range: 0 ~ 9223372036854775807
+	startingBalance = 100
+	#1人のプレイヤーが同時に出品できる上限数(0=無制限)
+	# Default: 0
+	# Range: 0 ~ 10000
+	maxListingsPerPlayer = 0
+
+["Kill Reward Settings"]
+	#モブを倒した際にお金がもらえる機能を有効にするか
+	killRewardEnabled = true
+	#trueの場合、enemybuff等で体力倍率がかかった後の実際の最大体力を
+	#基準に各Tierを判定・計算します。
+	killRewardUseCurrentMaxHealth = true
+	#Tier1(最も低額)の上限体力。この値以下のモブはtier1Rewardが固定で入る。
+	# Default: 200.0
+	# Range: 0.0 ~ 1000000.0
+	tier1MaxHealth = 200.0
+	#Tier1(体力がtier1MaxHealth以下)のモブを倒した際の固定報酬額
+	# Default: 5
+	# Range: 0 ~ 9223372036854775807
+	tier1Reward = 5
+	#Tier2の上限体力。tier1MaxHealthより大きく、この値未満のモブはtier2Reward。
+	# Default: 400.0
+	# Range: 0.0 ~ 1000000.0
+	tier2MaxHealth = 400.0
+	#Tier2のモブを倒した際の固定報酬額
+	# Default: 500
+	# Range: 0 ~ 9223372036854775807
+	tier2Reward = 500
+	#Tier3(体力がtier2MaxHealth以上)のモブを倒した際、体力1につき何円もらえるか。
+	# Default: 10.0
+	# Range: 0.0 ~ 1000.0
+	tier3RewardPerHealth = 10.0
+	#牛・豚・鶏などの友好モブを倒した際の固定報酬(Tier1〜3とは別枠)
+	# Default: 1
+	# Range: 0 ~ 9223372036854775807
+	friendlyMobReward = 1
+
+["Super Boss Reward Settings"]
+	#「超ボス級」として特別扱いする条件その1。
+	#他MOD(enemybuff等)による体力倍率がかかる前の、素の最大体力が
+	#この値以上であること。
+	# Default: 300.0
+	# Range: 0.0 ~ 1000000.0
+	superBossBaseHealthThreshold = 300.0
+	#「超ボス級」として特別扱いする条件その2。
+	#他MOD等で倍率がかかった後の、実際の最大体力がこの値以上であること。
+	#(この条件と superBossBaseHealthThreshold の両方を満たす場合のみ適用)
+	# Default: 600.0
+	# Range: 0.0 ~ 1000000.0
+	superBossCurrentHealthThreshold = 600.0
+	#超ボス級の条件を満たすモブを倒した際、実際の最大体力(倍率適用後)の
+	#何倍を報酬額にするか。Tier1〜3の通常計算より優先される。
+	#例: 20.0 = 倍率適用後の体力が700なら 700×20 = 14000円
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	superBossRewardPerHealth = 20.0
+
+["Kill Reward Rate Limit Settings"]
+	#モンスタートラップ等での荒稼ぎ防止のため、一定時間内の討伐報酬合計に上限を設けるか
+	rateLimitEnabled = true
+	#上限をリセットする間隔(tick, 20tick=1秒)。6000 = 5分ごとにリセット
+	# Default: 6000
+	# Range: 20 ~ 1000000
+	rateLimitWindowTicks = 6000
+	#rateLimitWindowTicks の期間内に1人が討伐報酬で獲得できる合計金額の上限
+	# Default: 2000
+	# Range: 0 ~ 9223372036854775807
+	rateLimitMaxReward = 2000
+	#falseの場合、Tier3(ボス級)の討伐報酬はこのレート制限の対象外(無制限)になる
+	rateLimitAppliesToTier3 = false

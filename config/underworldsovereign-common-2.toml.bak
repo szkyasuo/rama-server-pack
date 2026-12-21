@@ -1,0 +1,55 @@
+["Boss Stats"]
+	#Base max health before external multipliers (e.g., enemystatus 4x => 3200 HP).
+	# Default: 800.0
+	# Range: 50.0 ~ 1000000.0
+	baseHealth = 800.0
+	#Multiplier applied to all Underworld Sovereign attack damage.
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	damageMultiplier = 1.0
+	#Maximum damage the Sovereign can take from a single hit.
+	# Default: 35.0
+	# Range: 1.0 ~ 10000.0
+	damageCapPerHit = 35.0
+	#Multiplier for downtime between boss attacks (lower = faster combo pacing).
+	# Default: 1.0
+	# Range: 0.2 ~ 5.0
+	attackCooldownScale = 1.0
+	#HP ratio threshold to enter Phase 2 (Purgatory Awakening).
+	# Default: 0.7
+	# Range: 0.1 ~ 0.95
+	phase2HealthRatio = 0.7
+	#HP ratio threshold to enter Phase 3 (Sovereign of Oblivion).
+	# Default: 0.35
+	# Range: 0.05 ~ 0.85
+	phase3HealthRatio = 0.35
+	#Cooldown in ticks between Cataclysm phantom summon attacks (200 ticks = 10 seconds).
+	# Default: 200
+	# Range: 20 ~ 1200
+	phantomSummonCooldownTicks = 200
+
+["8-Player Raid Mechanics"]
+	#Distance beyond which incoming player attacks are suppressed by the abyssal barrier.
+	# Default: 24.0
+	# Range: 6.0 ~ 128.0
+	antiSniperRange = 24.0
+	#Damage multiplier applied to attacks exceeding antiSniperRange.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	antiSniperDamageMultiplier = 0.25
+	#Height above boss Y position that triggers Abyssal Gravity tether.
+	# Default: 6.5
+	# Range: 2.0 ~ 40.0
+	antiFlightHeightAboveBoss = 6.5
+	#Continuous ticks hovering above antiFlightHeightAboveBoss before tether activates.
+	# Default: 60
+	# Range: 10 ~ 400
+	antiFlightGraceTicks = 60
+	#Percentage of target max HP dealt when dragged down by Abyssal Gravity.
+	# Default: 0.1
+	# Range: 0.0 ~ 0.95
+	antiFlightMaxHpDamage = 0.1
+
+[Compatibility]
+	#If block_factorys_bosses:underworld_knight is missing, summon an armored Wither Skeleton fallback for testing.
+	useFallbackIfBossesRiseMissing = true

@@ -1,0 +1,66 @@
+["Mob Health Tier Settings"]
+	#この値以下の素の最大体力を持つモブは低体力として扱われます。
+	# Default: 12.0
+	# Range: 0.0 ~ 1000000.0
+	lowHealthThreshold = 12.0
+	#この値以上の素の最大体力を持つモブは高体力として扱われます。
+	# Default: 150.0
+	# Range: 0.0 ~ 1000000.0
+	highHealthThreshold = 150.0
+	#低体力モブに適用する最大体力倍率。
+	# Default: 1.0
+	# Range: 0.1 ~ 1000.0
+	lowHealthMultiplier = 1.0
+	#低体力・高体力のどちらにも該当しない通常モブに適用する最大体力倍率。
+	# Default: 8.0
+	# Range: 0.1 ~ 1000.0
+	midHealthMultiplier = 8.0
+	#高体力モブに適用する最大体力倍率。
+	# Default: 4.0
+	# Range: 0.1 ~ 1000.0
+	highHealthMultiplier = 4.0
+	#Infernal Mobsの強化個体に適用する最大HP倍率。通常倍率とは重ねません。
+	# Default: 4.0
+	# Range: 0.1 ~ 1000.0
+	infernalHealthMultiplier = 4.0
+	#基礎最大HP300未満のInfernal個体に適用する最大HP上限。
+	# Default: 1000.0
+	# Range: 1.0 ~ 1000000.0
+	infernalHpCap = 1000.0
+	#基礎最大HP300以上のInfernal個体に適用する最大HP上限。
+	# Default: 2000.0
+	# Range: 1.0 ~ 1000000.0
+	infernalHighHpCap = 2000.0
+	#Infernal個体のHP CAPを2000にする基礎最大HPの境界値。
+	# Default: 300.0
+	# Range: 1.0 ~ 1000000.0
+	infernalHighHpThreshold = 300.0
+	#友好モブは通常対象外。ただし基礎最大HPがこの値以上なら対象に含めます。
+	# Default: 50.0
+	# Range: 1.0 ~ 1000000.0
+	friendlyHpThreshold = 50.0
+
+["Attack Multiplier Settings"]
+	#低体力モブに適用する攻撃力倍率。
+	# Default: 4.0
+	# Range: 0.1 ~ 1000.0
+	lowAttackMultiplier = 4.0
+	#通常モブに適用する攻撃力倍率。
+	# Default: 4.0
+	# Range: 0.1 ~ 1000.0
+	midAttackMultiplier = 4.0
+	#高体力モブに適用する攻撃力倍率。
+	# Default: 4.0
+	# Range: 0.1 ~ 1000.0
+	highAttackMultiplier = 4.0
+
+["Target Settings"]
+	#通常判定に該当しない場合でも対象に含めるエンティティID。
+	forceIncludeEntityIds = ["minecraft:ender_dragon", "minecraft:wither"]
+	#プレイヤーが所有するモブ(召喚・テイム等)を強化対象から除外します。
+	excludePlayerOwnedMobs = true
+	#Iron's Spells 'n Spellbooksの召喚モブを、所有者判定に加えてクラス名/IDでも除外します。
+	excludeIronsSpellbooksSummons = true
+
+["Debug Settings"]
+	debugLogDamage = false

@@ -1,0 +1,28 @@
+#堆叠模式(修改保存后即时生效):
+#0 = 原版模式:模组不修改任何堆叠上限;
+#1 = 平衡模式:玩家自身物品栏(含快捷栏)最多 99,箱子/漏斗/背包/潜影盒等容器内仍为 maxStackSize;
+#2 = 全堆叠模式:所有地方(含玩家物品栏)均为 maxStackSize。
+#Stacking mode (hot-reloadable): 0=vanilla, 1=balanced (player inventory capped at 99, containers use maxStackSize), 2=full (everything uses maxStackSize).
+# Default: 1
+# Range: 0 ~ 2
+mode = 1
+#可堆叠物品的新堆叠上限(上限 10 亿,但个别原版运算对超大数值可能溢出,建议不超过 100 万)
+#The new max stack size for stackable items (1..1000000000; very large values may overflow some vanilla math, 1000000 recommended).
+# Default: 2048
+# Range: 1 ~ 1000000000
+maxStackSize = 2048
+#是否提升潜影盒的堆叠上限(只有内容物完全相同的盒子才会互相合并)
+#Whether to also raise the stack size of shulker boxes.
+stackShulkerBoxes = false
+#是否提升收纳袋的堆叠上限
+#Whether to also raise the stack size of bundles.
+stackBundles = false
+#是否提升有耐久度物品(工具/盔甲等)的堆叠上限
+#Whether to also raise the stack size of items with durability (tools/armor).
+stackDurabilityItems = false
+#保持原版堆叠上限的物品 ID 列表,例如 "minecraft:stick"
+#Item IDs whose stack size should not be changed.
+blacklist = []
+#单独指定某些物品的堆叠上限,格式 "minecraft:stick=16"(优先级高于 maxStackSize,可设为 1 表示不可堆叠)
+#Per-item stack size overrides, format "minecraft:stick=16" (takes priority over maxStackSize; 1 = not stackable).
+itemOverrides = []

@@ -1,0 +1,38 @@
+["Spell Damage Multiplier Settings"]
+	#Iron's Spellbooks本体(名前空間 irons_spellbooks)の呪文にのみ
+	#適用する一律倍率。T.O Magic 'n Extras 等のアドオン呪文には
+	#一切影響しません(otherModMultiplierが別途適用されます)。
+	#
+	#初期値4.0は、実測値(Iron本体終盤の魔法ダメージ約20 に対し、
+	#T.O(Annihilation)が約80出ていたという報告)を基にした
+	#「Iron本体をT.Oの火力水準まで引き上げる」ための倍率です。
+	# Default: 4.0
+	# Range: 0.1 ~ 1000.0
+	ironsSpellbooksMultiplier = 4.0
+	#irons_spellbooks以外の名前空間(T.O Magic 'n Extras等のアドオン)の
+	#呪文に適用する一律倍率。T.Oの火力は変更しない方針のため、
+	#デフォルトは1.0(変更なし)です。
+	# Default: 1.0
+	# Range: 0.1 ~ 1000.0
+	otherModMultiplier = 1.0
+	#上記2つの倍率(または個別override)に対して、
+	#さらに一律で掛け算する全体倍率。
+	#例: 1.2 = 現在の設定をさらに全体1.2倍する
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	globalScaleFactor = 1.0
+	#trueの場合、プレイヤーが発動した呪文によるダメージにのみ倍率を適用します。
+	#falseにすると敵(Wizard等)が使う呪文にも倍率がかかってしまうため、
+	#通常はtrue推奨です。
+	onlyPlayerCast = true
+	#特定の呪文だけ個別の倍率を指定したい場合に使うリスト。
+	#書式: "modid:spell_id=倍率"
+	#ここに書かれた呪文は ironsSpellbooksMultiplier / otherModMultiplier
+	#ではなく、指定した倍率がそのまま使われます(globalScaleFactorは
+	#別途乗算されます)。
+	#
+	#例: "irons_spellbooks:fireball=5.0"
+	#
+	#呪文IDが分からない場合は、ゲーム内で /damage @s 1 と入力してTab補完すると
+	#登録されている全ダメージタイプ/呪文IDの候補が確認できます。
+	spellOverrides = []

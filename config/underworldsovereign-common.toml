@@ -1,0 +1,57 @@
+["Boss Stats"]
+	#Base max health before external multipliers (e.g., enemystatus 4x => 3200 HP).
+	# Default: 800.0
+	# Range: 50.0 ~ 1000000.0
+	baseHealth = 800.0
+	#Multiplier applied to all Underworld Sovereign attack damage.
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	damageMultiplier = 1.0
+	#Maximum damage the Sovereign can take from a single hit.
+	# Default: 35.0
+	# Range: 1.0 ~ 10000.0
+	damageCapPerHit = 35.0
+	#Multiplier for downtime between boss attacks (lower = faster combo pacing).
+	# Default: 1.0
+	# Range: 0.2 ~ 5.0
+	attackCooldownScale = 1.0
+	#HP ratio threshold to enter Phase 2 (Purgatory Awakening).
+	# Default: 0.7
+	# Range: 0.1 ~ 0.95
+	phase2HealthRatio = 0.7
+	#HP ratio threshold to enter Phase 3 (Sovereign of Oblivion).
+	# Default: 0.35
+	# Range: 0.05 ~ 0.85
+	phase3HealthRatio = 0.35
+	#Cooldown in ticks between Cataclysm phantom summon attacks (200 ticks = 10 seconds).
+	# Default: 200
+	# Range: 20 ~ 1200
+	phantomSummonCooldownTicks = 200
+	#Base Cataclysm-style DPS bucket drain per second for up to 4 combat players.
+	# Default: 25.0
+	# Range: 1.0 ~ 10000.0
+	dpsCap = 25.0
+	#Natural HP healed per second when out of combat (no target & 10s since last hit).
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	outOfCombatHealPerSecond = 20.0
+	#Extra DPS cap per active combat player above 4 players (default: 4 players = 25 DPS, 8 players = 50 DPS).
+	# Default: 6.25
+	# Range: 0.0 ~ 10000.0
+	dpsCapBonusPerExtraPlayer = 6.25
+
+["8-Player Raid Mechanics"]
+	#Distance (blocks) where Cataclysm-style linear ranged damage falloff begins.
+	# Default: 12.0
+	# Range: 1.0 ~ 128.0
+	rangeFalloffStart = 10.0
+	#Distance (blocks) at or beyond which all incoming attacks deal 0 damage (complete immunity).
+	# Default: 18.0
+	# Range: 1.0 ~ 128.0
+	rangeImmunityLimit = 15.0
+
+[Compatibility]
+	#If frozen_dominion:velkhar is missing, summon an armored Wither Skeleton fallback for testing.
+	useFallbackIfBossesRiseMissing = true
+	#Blocks natural Frozen Dominion structures, mobs, recipes, and world loot while allowing players to keep and use Frozen Dominion reward items.
+	sealFrozenDominionNaturalContent = true

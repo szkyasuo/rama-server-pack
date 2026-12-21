@@ -1,0 +1,13 @@
+name = "rama_server"
+author = "rama"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5db89c041b7be7a3aae4d2e4a4254f29506057d1899cd2b6ffd6c865b77ea3cb"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

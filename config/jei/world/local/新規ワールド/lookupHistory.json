@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"underworldsovereign:debug_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"underworldsovereign:sovereign_sigil"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"underworldsovereign:debug_oneshot_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
