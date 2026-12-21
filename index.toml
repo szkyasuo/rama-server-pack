@@ -2801,6 +2801,10 @@ file = "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar"
 hash = "b7e1ce718ae38d62fa20d50708038265128350c1f9b363c21ca084613c8d6ce1"
 
 [[files]]
+file = "mods/tacz_attributes-1.2+1.21.1.jar"
+hash = "e35254bb898035db703bcb377fcbfad7ee4e13091784acf7f0a27a55f97795a2"
+
+[[files]]
 file = "mods/taczstatus-1.21.1-1.0.0.jar"
 hash = "cb32410e22e9ee43553ca74803dce8186afd62fa524851919b501ca3343458ba"
 
