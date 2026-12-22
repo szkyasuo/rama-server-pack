@@ -2353,10 +2353,6 @@ file = "mods/appleskin-neoforge-mc1.21-3.0.9.jar"
 hash = "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df"
 
 [[files]]
-file = "mods/aquamirae-neoforge-1.21.1-7.2.13.jar"
-hash = "665927e1edf73101f2014682659a756d2972f6fbff0f54b3db4fdebba288c8e2"
-
-[[files]]
 file = "mods/architectury-13.0.12-neoforge.jar"
 hash = "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0"
 
@@ -2665,8 +2661,8 @@ file = "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar"
 hash = "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184"
 
 [[files]]
-file = "mods/mekasuitbossdrops-1.0.2.jar"
-hash = "0ad49b81239dc25b9a9664095c843a42df717d5f9cc205c6785798891cdca376"
+file = "mods/mekasuitbossdrops-1.0.3.jar"
+hash = "a48d6ea877e9a34ae8426ee8d94fd7eaeaba6ee2aff6d223c88c205192fc066b"
 
 [[files]]
 file = "mods/mekmm-1.21.1-1.4.1.jar"
@@ -2833,8 +2829,8 @@ file = "mods/twilightforest-1.21.1-4.8.3345-universal.jar"
 hash = "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35"
 
 [[files]]
-file = "mods/underworldsovereign-1.0.0.jar"
-hash = "4f265840ef01c2cc07496f4bd46dec22a4e9b9759b8421b3080c1ff33b4ab997"
+file = "mods/underworldsovereign-1.0.2.jar"
+hash = "fa9ba4d65f1c39f0a5e8407bd0beb6a5bee59eb9590a9dcd09391464323a2278"
 
 [[files]]
 file = "mods/waystones-neoforge-1.21.1-21.1.48.jar"
