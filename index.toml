@@ -2641,6 +2641,10 @@ file = "mods/majobroom-neoforge-1.21.1-2.0.2.jar"
 hash = "1f416578b542c19b4b0695cb32c428bfa7e601db70cece582ec34a3591b7294a"
 
 [[files]]
+file = "mods/mallardguard-1.57d.jar"
+hash = "b4af644b2bb9caa3b142672bbeace3fa8b095632e666337eedb2bc23b2bc1da2"
+
+[[files]]
 file = "mods/mcw-bridges-3.1.2-mc1.21.1neoforge.jar"
 hash = "070b817d3282760d9789b22ce13779613c8b558e02012fd5884d343175d88fd9"
 
