@@ -2485,8 +2485,8 @@ file = "mods/enemyarmorpenetration-1.21.1-1.0.0.jar"
 hash = "9e299c3feaa881706a8562e4b9810ce38c87e357f43bdc00eace1c14aed63c26"
 
 [[files]]
-file = "mods/enemystatus-1.21.1-1.0.0.jar"
-hash = "125d014328c2b4da122ad5541590d06c9fd931450c1cfb12b025f7b36de9bf69"
+file = "mods/enemystatus-1.21.1-1.0.1.jar"
+hash = "2bfac1d3cb272d8ba69c966de818947e211bf8a6b9eeae00721ed1e64c0f68de"
 
 [[files]]
 file = "mods/familiarslib-1.21.1-2.1.jar"
